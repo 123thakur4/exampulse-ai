@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "defence-2023-1",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "I like that boy.",
+    "options": [
+      "Noun",
+      "Demonstrative Pronoun",
+      "Participle",
+      "Conjunction"
+    ],
+    "answer": "Demonstrative Pronoun"
+  },
+  {
+    "id": "defence-2023-2",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "Without health there is no happiness.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ],
+    "answer": "Noun"
+  },
+  {
+    "id": "defence-2023-3",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "You have no sense.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ],
+    "answer": "Adjective"
+  },
+  {
+    "id": "defence-2023-4",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "None of these cars is in use.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ],
+    "answer": "Pronoun"
+  },
+  {
+    "id": "defence-2023-5",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "We shall now begin to work.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Adverb"
+    ],
+    "answer": "Adverb"
+  },
+  {
+    "id": "defence-2023-6",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "Owing to his ill health, he retired from business.",
+    "options": [
+      "Noun",
+      "Conjunction",
+      "Demonstrative Pronoun",
+      "Preposition"
+    ],
+    "answer": "Preposition"
+  },
+  {
+    "id": "defence-2023-7",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "My sister is just sixteen and therefore not eligible to vote.",
+    "options": [
+      "Noun",
+      "Pronoun",
+      "Adjective",
+      "Conjunction"
+    ],
+    "answer": "Conjunction"
+  },
+  {
+    "id": "defence-2023-8",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "They tried to find fault with us.",
+    "options": [
+      "Participle",
+      "Determiner",
+      "Verb",
+      "Adverb",
+      "Infinitive",
+      "Gerund",
+      "Preposition"
+    ],
+    "answer": "Infinitive"
+  },
+  {
+    "id": "defence-2023-9",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "Which way shall we go?",
+    "options": [
+      "Reflexive Pronoun",
+      "Noun",
+      "Demonstrative Pronoun",
+      "Gerund",
+      "Distributive Pronoun",
+      "Conjunction",
+      "Indefinite Pronoun",
+      "Adjective"
+    ],
+    "answer": "Demonstrative Pronoun"
+  },
+  {
+    "id": "defence-2023-10",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Word Classes",
+    "subtopic": "Parts of Speech Identification",
+    "pattern": "Direct Conceptual",
+    "question": "Alas! He is dead.",
+    "options": [
+      "Adverb",
+      "Determiner",
+      "Adjective",
+      "Conjunction",
+      "Preposition",
+      "Pronoun",
+      "Interjection"
+    ],
+    "answer": "Interjection"
+  },
+  {
+    "id": "defence-2023-11",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "Near villages or herder camps shangdongs are traditional stonewalls, usually built P Q R S trapping pits with inverted funnel-shaped.",
+    "options": [
+      "RSPQ",
+      "SPQR",
+      "PRSQ",
+      "QSRP"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-12",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "Several antiquities from other nations over the years India has brought back P Q R S.",
+    "options": [
+      "RSPQ",
+      "RQSP",
+      "QRSP",
+      "QSPR"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-13",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "The Aravalli hill ranges of the Yamuna river and P Q are spread out over the natural landscapes the biodiversity parks R S.",
+    "options": [
+      "PRSQ",
+      "QRSP",
+      "SRQP",
+      "QSPR"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-14",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "The family found out their mother's friends were going to that some of P Q R Poland in a car S.",
+    "options": [
+      "PRQS",
+      "QSPR",
+      "SPRQ",
+      "RQSP"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-15",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "Earth may seem immense from the perspective of humans and almost limitless P Q R living on its surface S.",
+    "options": [
+      "PQRS",
+      "SPRQ",
+      "QSPR",
+      "RPSQ"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-16",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "In terms of trading volumes, have grown substantially P market capitalization and turnover the Indian financial markets R S.",
+    "options": [
+      "PQRS",
+      "QRPS",
+      "RSPQ",
+      "SQPR"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-17",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Defence",
+    "topic": "Pattern Matching",
+    "subtopic": "Letter Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "Emerge at last into a country of unearthly beauty P Q R that valley of darkness S.",
+    "options": [
+      "PRQS",
+      "QSPR",
+      "RPQS",
+      "SQRP"
+    ],
+    "answer": "Unknown"
+  },
+  {
+    "id": "defence-2023-18",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "should regard the victory of his side as assured and highly ___",
+    "options": [
+      "unpleasant",
+      "unlikely",
+      "desirable",
+      "malignant"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "defence-2023-19",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "He was ___ speaker that I had ever heard.",
+    "options": [
+      "the most eloquent",
+      "the more eloquent",
+      "very eloquent",
+      "eloquent"
+    ],
+    "answer": "the most eloquent"
+  },
+  {
+    "id": "defence-2023-20",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "What was the name of the person to ___ you spoke on the phone?",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "answer": "whom"
+  },
+  {
+    "id": "defence-2023-21",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Have you seen Mohan ___?",
+    "options": [
+      "lately",
+      "yesterday",
+      "lastly",
+      "infrastructure"
+    ],
+    "answer": "lately"
+  },
+  {
+    "id": "defence-2023-22",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "We live in ___ an old house.",
+    "options": [
+      "rather",
+      "fairly",
+      "quite",
+      "pretty"
+    ],
+    "answer": "rather"
+  },
+  {
+    "id": "defence-2023-23",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "I'm playing tennis tomorrow unless ___ of reforms.",
+    "options": [
+      "it rains",
+      "it doesn't rain",
+      "it trained",
+      "it may rain"
+    ],
+    "answer": "it rains"
+  },
+  {
+    "id": "defence-2023-24",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The ___ of the car is unknown.",
+    "options": [
+      "make up",
+      "making",
+      "made up",
+      "make"
+    ],
+    "answer": "make"
+  },
+  {
+    "id": "defence-2023-25",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "He paid his debts ___ to the last penny.",
+    "options": [
+      "down",
+      "over",
+      "full",
+      "fully"
+    ],
+    "answer": "fully"
+  },
+  {
+    "id": "defence-2023-26",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "India has become with time accounting for 25 per cent of the total available water the world's largest extractor of groundwater.",
+    "options": [
+      "PQRS",
+      "PRSQ",
+      "QPSR",
+      "QRPS"
+    ],
+    "answer": "QPSR"
+  },
+  {
+    "id": "defence-2023-27",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "present existential perils all over the world the extremes of climate change",
+    "options": [
+      "RSPQ",
+      "PRSQ",
+      "QPSR",
+      "QRPS"
+    ],
+    "answer": "RSPQ"
+  },
+  {
+    "id": "defence-2023-28",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "the company forecasts aviation market amongst the G20 countries that India will be the fastest growing",
+    "options": [
+      "RSPQ",
+      "PSQR",
+      "SPQR",
+      "QRPS"
+    ],
+    "answer": "PSQR"
+  },
+  {
+    "id": "defence-2023-29",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Sentence Arrangement",
+    "pattern": "Direct Conceptual",
+    "question": "28. earth may seem immense from the perspective of humans and almost limitless living on its surface",
+    "options": [
+      "PQRS",
+      "SPRQ",
+      "QSPR",
+      "RPSQ"
+    ],
+    "answer": "PQRS"
+  },
+  {
+    "id": "defence-2023-30",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Sentence Arrangement",
+    "pattern": "Direct Conceptual",
+    "question": "29. in terms of trading volumes, have grown substantially market capitalization and turnover the Indian financial markets",
+    "options": [
+      "PQRS",
+      "QRPS",
+      "RSPQ",
+      "SQPR"
+    ],
+    "answer": "PQRS"
+  },
+  {
+    "id": "defence-2023-31",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Sentence Arrangement",
+    "pattern": "Direct Conceptual",
+    "question": "30. emerge at last into a country of unearthly beauty that valley of darkness",
+    "options": [
+      "PRQS",
+      "QSPR",
+      "RPQS",
+      "SQRP"
+    ],
+    "answer": "PRQS"
+  },
+  {
+    "id": "defence-2023-32",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Have an axe to grind",
+    "options": [
+      "to have a selfish aim or motive",
+      "to be in trouble",
+      "to be very healthy",
+      "to be good at the workplace"
+    ],
+    "answer": "to have a selfish aim or motive"
+  },
+  {
+    "id": "defence-2023-33",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Bite the bullet",
+    "options": [
+      "to begin to behave in a more positive way",
+      "to start doing something in a very keen way",
+      "to accept something unpleasant",
+      "to try to do more than you are able to"
+    ],
+    "answer": "to accept something unpleasant"
+  },
+  {
+    "id": "defence-2023-34",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Pay over the odds",
+    "options": [
+      "to get dividends for investments",
+      "to work hard to make payments",
+      "to treat someone in the bad way",
+      "to pay more for something than it appears to be worth"
+    ],
+    "answer": "to pay more for something than it appears to be worth"
+  },
+  {
+    "id": "defence-2023-35",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Play to the gallery",
+    "options": [
+      "to do something alone",
+      "to say things that will make people admire you",
+      "to be in a very annoying way",
+      "to take big risks in business"
+    ],
+    "answer": "to say things that will make people admire you"
+  },
+  {
+    "id": "defence-2023-36",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Be in the soup",
+    "options": [
+      "to be in trouble",
+      "to be very healthy",
+      "to be good at the workplace",
+      "to be honest to people"
+    ],
+    "answer": "to be in trouble"
+  },
+  {
+    "id": "defence-2023-37",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "A turn of the screw",
+    "options": [
+      "to begin to behave in a more positive way",
+      "to start doing something in a very keen way",
+      "to accept something unpleasant",
+      "an action which makes a bad situation worse"
+    ],
+    "answer": "an action which makes a bad situation worse"
+  },
+  {
+    "id": "defence-2023-38",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "A white elephant",
+    "options": [
+      "someone who is completely good and honest",
+      "something that has cost a lot of money but has no useful purpose",
+      "situation where you waste time looking for something",
+      "a jovial and respected person"
+    ],
+    "answer": "something that has cost a lot of money but has no useful purpose"
+  },
+  {
+    "id": "defence-2023-39",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "A hot potato",
+    "options": [
+      "to get dividends for investments",
+      "something that is difficult to deal with",
+      "to treat someone in the bad way",
+      "to pay more for something than it appears to be worth"
+    ],
+    "answer": "something that is difficult to deal with"
+  },
+  {
+    "id": "defence-2023-40",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Meaning of Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Apples and oranges",
+    "options": [
+      "to do something alone",
+      "people who argue a lot",
+      "people who are different and thus incomparable",
+      "people who fight over minor issues"
+    ],
+    "answer": "people who are different and thus incomparable"
+  },
+  {
+    "id": "defence-2023-41",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Guest is unwelcome when he stays too long.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(d)"
+  },
+  {
+    "id": "defence-2023-42",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "My friend and benefactor has come.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(a)"
+  },
+  {
+    "id": "defence-2023-43",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Either he or I am mistaken.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(a)"
+  },
+  {
+    "id": "defence-2023-44",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Each of these substances are found in India.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(b)"
+  },
+  {
+    "id": "defence-2023-45",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Who do you wish to see?",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(a)"
+  },
+  {
+    "id": "defence-2023-46",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "It was one of the best speeches that has ever been made in the Parliament.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+    ],
+    "answer": "(a)"
+  },
+  {
+    "id": "defence-2023-47",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Ordering of Sentences",
+    "subtopic": "Sentence Arrangement",
+    "pattern": "Direct Conceptual",
+    "question": "ORDERING OF SENTENCES Directions: In this section, each item consists of six sentences of a passage. The first and sixth sentences are marked as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. This is followed by four options each suggesting a sequence of the sentences. Identify the most appropriate option.",
+    "options": [
+      "RSPQ",
+      "QSRP",
+      "SQPR",
+      "PSRQ"
+    ],
+    "answer": "QSRP"
+  },
+  {
+    "id": "defence-2023-48",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be The royal palace was maintained in a great state.",
+    "options": [
+      "RSPQ",
+      "PQSR",
+      "SPQR",
+      "RPSQ"
+    ],
+    "answer": "SPQR"
+  },
+  {
+    "id": "defence-2023-49",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be Manipur regained its independence in 1947 and merged into Indian Union in 1949.",
+    "options": [
+      "RSPQ",
+      "QRPS",
+      "PQSR",
+      "QPSR"
+    ],
+    "answer": "QRPS"
+  },
+  {
+    "id": "defence-2023-50",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be The widespread assumption has been that modernization means westernization.",
+    "options": [
+      "RSPQ",
+      "PQRS",
+      "RSQP",
+      "QPRS"
+    ],
+    "answer": "PQRS"
+  },
+  {
+    "id": "defence-2023-51",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "General Knowledge",
+    "topic": "Agriculture",
+    "subtopic": "Irrigation Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "In agriculture, water is mainly used for irrigation. The correct sequence should be used for irrigation.",
+    "options": [
+      "PRQS",
+      "SPRQ",
+      "QPRS",
+      "RSPQ"
+    ],
+    "answer": "PRQS"
+  },
+  {
+    "id": "defence-2023-52",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "General Knowledge",
+    "topic": "Management",
+    "subtopic": "Management Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be used for customer satisfaction as an overriding priority.",
+    "options": [
+      "RPSQ",
+      "RSPQ",
+      "SPQR",
+      "QPRS"
+    ],
+    "answer": "RPSQ"
+  },
+  {
+    "id": "defence-2023-53",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "General Knowledge",
+    "topic": "History",
+    "subtopic": "Historical Sequence",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be used for the name derived from the local Mother Goddess, Pampadevi.",
+    "options": [
+      "PQRS",
+      "RSPQ",
+      "SRQP",
+      "QPRS"
+    ],
+    "answer": "PQRS"
+  },
+  {
+    "id": "defence-2023-54",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "General Knowledge",
+    "topic": "Indian History",
+    "subtopic": "Freedom Struggle",
+    "pattern": "Direct Conceptual",
+    "question": "The correct sequence should be",
+    "options": [
+      "PQSR",
+      "SRQP",
+      "RPQS",
+      "QPRS"
+    ],
+    "answer": "SRQP"
+  },
+  {
+    "id": "defence-2023-55",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "Brevity is the soul of wit.",
+    "options": [
+      "concision",
+      "economy",
+      "terseness",
+      "verbosity"
+    ],
+    "answer": "verbosity"
+  },
+  {
+    "id": "defence-2023-56",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "Blend the grains to make a smooth paste.",
+    "options": [
+      "separate",
+      "mingle",
+      "coalesce",
+      "amalgamate"
+    ],
+    "answer": "separate"
+  },
+  {
+    "id": "defence-2023-57",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "The project wasted a considerable amount of time and money.",
+    "options": [
+      "cease",
+      "conserve",
+      "sustain",
+      "maintain"
+    ],
+    "answer": "conserve"
+  },
+  {
+    "id": "defence-2023-58",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "She has always been disdainful of people who haven't been to college.",
+    "options": [
+      "contemptuous",
+      "dismissive",
+      "scornful",
+      "respectful"
+    ],
+    "answer": "respectful"
+  },
+  {
+    "id": "defence-2023-59",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "He had a frugal lunch.",
+    "options": [
+      "sparing",
+      "extravagant",
+      "meagre",
+      "delicious"
+    ],
+    "answer": "extravagant"
+  },
+  {
+    "id": "defence-2023-60",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "He is forced to lead an itinerant life.",
+    "options": [
+      "vagrant",
+      "roving",
+      "settled",
+      "nomadic"
+    ],
+    "answer": "settled"
+  },
+  {
+    "id": "defence-2023-61",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "His malicious intentions were aborted.",
+    "options": [
+      "pernicious",
+      "spiteful",
+      "benevolent",
+      "vindictive"
+    ],
+    "answer": "benevolent"
+  },
+  {
+    "id": "defence-2023-62",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "Comics tend to perpetuate several myths.",
+    "options": [
+      "cease",
+      "conserve",
+      "sustain",
+      "maintain"
+    ],
+    "answer": "cease"
+  },
+  {
+    "id": "defence-2023-63",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "Krishna is a redoubtable person.",
+    "options": [
+      "formidable",
+      "fearsome",
+      "awe inspiring",
+      "unimpressive"
+    ],
+    "answer": "unimpressive"
+  },
+  {
+    "id": "defence-2023-64",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Vocabulary",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "The movie is about fusion of old and contemporary ideas.",
+    "options": [
+      "joining",
+      "bonding",
+      "separation",
+      "blending"
+    ],
+    "answer": "separation"
+  },
+  {
+    "id": "defence-2023-65",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Cloze Test",
+    "pattern": "Direct Conceptual",
+    "question": "It is necessary, ___, to consider, not its proper justification in ___ past agreements,",
+    "options": [
+      "in regard to",
+      "connecting",
+      "describing",
+      "linking"
+    ],
+    "answer": "in regard to"
+  },
+  {
+    "id": "defence-2023-66",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Cloze Test",
+    "pattern": "Direct Conceptual",
+    "question": "At the beginning of a war, each nation, under the influence of what is called ___",
+    "options": [
+      "disloyalty",
+      "patriotism",
+      "infidelity",
+      "falseness"
+    ],
+    "answer": "patriotism"
+  },
+  {
+    "id": "defence-2023-67",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "They were informed that the inaugural ___ version of the scheme",
+    "options": [
+      "had three parts.",
+      "was three parts.",
+      "have three parts.",
+      "had has three parts."
+    ],
+    "answer": "had three parts."
+  },
+  {
+    "id": "defence-2023-68",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "Julia got married ___",
+    "options": [
+      "as she was 22.",
+      "when she was 22.",
+      "because she was 22.",
+      "since she was 22."
+    ],
+    "answer": "when she was 22."
+  },
+  {
+    "id": "defence-2023-69",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "What would you do ___",
+    "options": [
+      "if you would won a lot of money?",
+      "if you have won a lot of money?",
+      "if you will win a lot of moneys?",
+      "if you won a lot of money?"
+    ],
+    "answer": "if you won a lot of money?"
+  },
+  {
+    "id": "defence-2023-70",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "What time ___",
+    "options": [
+      "does this train get at London?",
+      "does this train get in London?",
+      "does this train get into London?",
+      "does this train get to London?"
+    ],
+    "answer": "does this train get to London?"
+  },
+  {
+    "id": "defence-2023-71",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "If it stopped raining ___",
+    "options": [
+      "we had gone out.",
+      "we could go out.",
+      "we should go out.",
+      "we ought to go out."
+    ],
+    "answer": "we could go out."
+  },
+  {
+    "id": "defence-2023-72",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "Let me know ___",
+    "options": [
+      "if you have any further news.",
+      "if you had any further news.",
+      "if you has any further news.",
+      "if you had have any further news."
+    ],
+    "answer": "if you have any further news."
+  },
+  {
+    "id": "defence-2023-73",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "I am trying to ___",
+    "options": [
+      "shut down on coffee.",
+      "cut down on coffee.",
+      "break down on coffee.",
+      "turn down on coffee."
+    ],
+    "answer": "cut down on coffee."
+  },
+  {
+    "id": "defence-2023-74",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "Many accidents ___",
+    "options": [
+      "at the cheap hotel in the town.",
+      "at thecheaper hotel in the town.",
+      "atthecheapesthotel in the town.",
+      "at a cheapest hotel in the town."
+    ],
+    "answer": "at the cheap hotel in the town."
+  },
+  {
+    "id": "defence-2023-75",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Comprehension",
+    "subtopic": "Passage",
+    "pattern": "Direct Conceptual",
+    "question": "The general tone of the passage is",
+    "options": [
+      "critical",
+      "descriptive",
+      "demonstrative",
+      "informational"
+    ],
+    "answer": "critical"
+  },
+  {
+    "id": "defence-2023-76",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Comprehension",
+    "subtopic": "Passage",
+    "pattern": "Direct Conceptual",
+    "question": "The use of machines has failed to bring us",
+    "options": [
+      "spiritual freedom",
+      "more leisure and more energy",
+      "slavery and destruction",
+      "culture and civilization"
+    ],
+    "answer": "culture and civilization"
+  },
+  {
+    "id": "defence-2023-77",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "subtopic": "Passage-based Questions",
+    "pattern": "Direct Conceptual",
+    "question": "Plastic has distressing effects on",
+    "options": [
+      "only humans",
+      "only marine life",
+      "both humans and marine life",
+      "None of the above"
+    ],
+    "answer": "both humans and marine life"
+  },
+  {
+    "id": "defence-2023-78",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "subtopic": "Passage-based Questions",
+    "pattern": "Direct Conceptual",
+    "question": "Plastic and plastic particles can be found",
+    "options": [
+      "in the oceanic depths",
+      "on mountain tops",
+      "in metals and minerals",
+      "has multiple uses in our everyday lives"
+    ],
+    "answer": "in the oceanic depths"
+  },
+  {
+    "id": "defence-2023-79",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "subtopic": "Passage-based Questions",
+    "pattern": "Direct Conceptual",
+    "question": "Plastic pollution appears to be",
+    "options": [
+      "an epidemic",
+      "a pandemic",
+      "a small menace",
+      "a temporal health issue"
+    ],
+    "answer": "an epidemic"
+  },
+  {
+    "id": "defence-2023-80",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Reading Comprehension",
+    "subtopic": "Passage-based Questions",
+    "pattern": "Direct Conceptual",
+    "question": "Plastic is considered an essential commodity because",
+    "options": [
+      "it has made our lives easier",
+      "it causes health hazard",
+      "it clogs natural ecosystem",
+      "None of the above"
+    ],
+    "answer": "it has made our lives easier"
+  },
+  {
+    "id": "defence-2023-81",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "The artist pranced around the stage",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Verb"
+    ],
+    "answer": "Verb"
+  },
+  {
+    "id": "defence-2023-82",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "Put the fork and knife in the cutlery box",
+    "options": [
+      "Noun",
+      "Adverb",
+      "Verb",
+      "Determiner"
+    ],
+    "answer": "Noun"
+  },
+  {
+    "id": "defence-2023-83",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "She came slowly up to the main door",
+    "options": [
+      "Adverb",
+      "Noun",
+      "Verb",
+      "Preposition"
+    ],
+    "answer": "Adverb"
+  },
+  {
+    "id": "defence-2023-84",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "Oh no! I am getting late for the",
+    "options": [
+      "Preposition",
+      "Article",
+      "Noun",
+      "Interjection"
+    ],
+    "answer": "Interjection"
+  },
+  {
+    "id": "defence-2023-85",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "They are all going to attend the singing enthusiastically",
+    "options": [
+      "Noun",
+      "Adjective",
+      "Adverb",
+      "Pronoun"
+    ],
+    "answer": "Noun"
+  },
+  {
+    "id": "defence-2023-86",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "The sun shone through the dull grey clouds",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Adverb",
+      "Adjective"
+    ],
+    "answer": "Preposition"
+  },
+  {
+    "id": "defence-2023-87",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "The Principal is presiding over the meeting",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Pronoun"
+    ],
+    "answer": "Verb"
+  },
+  {
+    "id": "defence-2023-88",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Parts of Speech",
+    "pattern": "Direct Conceptual",
+    "question": "Cash machines permit people to withdraw money at any time",
+    "options": [
+      "Preposition",
+      "Verb",
+      "Noun",
+      "Interjection"
+    ],
+    "answer": "Verb"
+  },
+  {
+    "id": "defence-2023-89",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Law and Society",
+    "subtopic": "Criminal Law",
+    "pattern": "Direct Conceptual",
+    "question": "Many laws have been made to deal with the problems of ...",
+    "options": [
+      "offences",
+      "terror",
+      "criminals",
+      "difficulties"
+    ],
+    "answer": "offences"
+  },
+  {
+    "id": "defence-2023-90",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Literature",
+    "subtopic": "Manipur Literature",
+    "pattern": "Direct Conceptual",
+    "question": "In Manipur, the most important piece of literary work that continues to ... a sense of patriotism is 'Khongjom Parva'.",
+    "options": [
+      "instil",
+      "install",
+      "installs",
+      "installed"
+    ],
+    "answer": "instil"
+  },
+  {
+    "id": "defence-2023-91",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Literature",
+    "subtopic": "Women's Autobiographies",
+    "pattern": "Direct Conceptual",
+    "question": "Women's autobiographies in the post-Independence period can be seen as ... of their literary interest.",
+    "options": [
+      "subsistence",
+      "insistence",
+      "evidence",
+      "dependence"
+    ],
+    "answer": "evidence"
+  },
+  {
+    "id": "defence-2023-92",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Sentence Construction",
+    "pattern": "Direct Conceptual",
+    "question": "21. Arrange the following parts to form a correct sentence: P, Q, R, S.",
+    "options": [
+      "PQRS",
+      "RQPS",
+      "QPSR",
+      "QRPS"
+    ],
+    "answer": "QPSR"
+  },
+  {
+    "id": "defence-2023-93",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Sentence Construction",
+    "pattern": "Direct Conceptual",
+    "question": "22. Arrange the following parts to form a correct sentence: P, Q, R, S.",
+    "options": [
+      "PQRS",
+      "SRQP",
+      "SQPR",
+      "QRSP"
+    ],
+    "answer": "SQPR"
+  },
+  {
+    "id": "defence-2023-94",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Political Science",
+    "topic": "Political Concepts",
+    "subtopic": "Political Ideology",
+    "pattern": "Direct Conceptual",
+    "question": "26. moderation and compromise may mean that multiparty",
+    "options": [
+      "PQRS",
+      "QPSR",
+      "SPQR",
+      "SQRP"
+    ],
+    "answer": "SPQR"
+  },
+  {
+    "id": "defence-2023-95",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Political Science",
+    "topic": "Political Concepts",
+    "subtopic": "Political Ideology",
+    "pattern": "Direct Conceptual",
+    "question": "27. even after an offence has been committed provisions for women still is dependent on the observations of the rules of procedure and evidence by the implementing agencies the criminal justice administration with all its favourable",
+    "options": [
+      "PSQR",
+      "PQS R",
+      "PRSQ",
+      "SQRP"
+    ],
+    "answer": "PRSQ"
+  },
+  {
+    "id": "defence-2023-96",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "Political Science",
+    "topic": "Political Concepts",
+    "subtopic": "Political Ideology",
+    "pattern": "Direct Conceptual",
+    "question": "28. similar contents to earn more revenues the theatre management appreciated the popularity of such themes and emphasised staging plays with",
+    "options": [
+      "QRSP",
+      "QRPS",
+      "PQRS",
+      "PSQR"
+    ],
+    "answer": "PQRS"
+  },
+  {
+    "id": "defence-2023-97",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Spotting Errors",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "You should read the newspaper regularly to be update with current affairs.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "defence-2023-98",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Spotting Errors",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Our grandparents will be visited by us this weekend.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "defence-2023-99",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Spotting Errors",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "However, the task is from done, particularly in ensuring equity in the distribution of quality education.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "defence-2023-100",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Spotting Errors",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Looking ahead, the university is expunging revenue generation opportunities to add more facilities for students and staff.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "defence-2023-101",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Spotting Errors",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "If you are interested in applying for the job, your application must received by Friday.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "defence-2023-102",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Perhaps the biggest threat today is the impact of climate change on food systems and livelihoods of poor farmers.",
+    "options": [
+      "No error",
+      "Error",
+      "Error in the word 'impact'",
+      "Error in the word 'livelihoods'"
+    ],
+    "answer": "No error"
+  },
+  {
+    "id": "defence-2023-103",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "In such a volatile global environment, it is heartening that India demonstrated admirable resilience and achieved robust recovery.",
+    "options": [
+      "No error",
+      "Error",
+      "Error in the word 'volatility'",
+      "Error in the word 'robust'"
+    ],
+    "answer": "No error"
+  },
+  {
+    "id": "defence-2023-104",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Write an email to your friend expressing you regret for not being able to attend his birthday party.",
+    "options": [
+      "No error",
+      "Error",
+      "Error in the phrase 'expressing you regret'",
+      "Error in the phrase 'not being able'"
+    ],
+    "answer": "Error"
+  },
+  {
+    "id": "defence-2023-105",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Migrating elephant herds appear like West Bengal so much that they spend more time here than in the neighbouring states from where they cross over.",
+    "options": [
+      "No error",
+      "Error",
+      "Error in the phrase 'appear like West Bengal'",
+      "Error in the phrase 'neighbouring states'"
+    ],
+    "answer": "Error"
+  },
+  {
+    "id": "defence-2023-106",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Trucked neatly under the pile of clothes in the cupboard are the letters written by my mother to my father thirty years ago.",
+    "options": [
+      "No error",
+      "Error",
+      "Error in the word 'Trucked'",
+      "Error in the phrase 'thirty years ago'"
+    ],
+    "answer": "No error"
+  },
+  {
+    "id": "defence-2023-107",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Synonyms",
+    "subtopic": "Synonyms",
+    "pattern": "Direct Conceptual",
+    "question": "His views on the matter are utopian.",
+    "options": [
+      "realistic",
+      "ideal",
+      "ineffectual",
+      "materialistic"
+    ],
+    "answer": "ideal"
+  },
+  {
+    "id": "defence-2023-108",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Synonyms",
+    "subtopic": "Synonyms",
+    "pattern": "Direct Conceptual",
+    "question": "The shortage of funds will render nugatory the implementation of reform policies.",
+    "options": [
+      "explicit",
+      "implicit",
+      "ineffectual",
+      "composite"
+    ],
+    "answer": "ineffectual"
+  },
+  {
+    "id": "defence-2023-109",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "Developing ___ in a diverse country requires detailed planning.",
+    "options": [
+      "growth",
+      "scarcity",
+      "poverty",
+      "infrastructure"
+    ],
+    "answer": "infrastructure"
+  },
+  {
+    "id": "defence-2023-110",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "The ___ growth in the Indian financial markets can be attributed to a number of reforms.",
+    "options": [
+      "efficiency",
+      "phenomenal",
+      "catastrophe",
+      "meteor"
+    ],
+    "answer": "phenomenal"
+  },
+  {
+    "id": "defence-2023-111",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Arrange the Letters",
+    "pattern": "Direct Conceptual",
+    "question": "24. near villages or herder camps shangdongs are traditional stonewalls,usually built P Q R trapping pits with inverted funnel-shaped S",
+    "options": [
+      "RSPQ",
+      "SPQR",
+      "PRSQ",
+      "QSRP"
+    ],
+    "answer": "SPQR"
+  },
+  {
+    "id": "defence-2023-112",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Arrange the Letters",
+    "pattern": "Direct Conceptual",
+    "question": "25. several antiquities from other nations over the years India has broughtback P Q R S",
+    "options": [
+      "RSPQ",
+      "RQSP",
+      "QRSP",
+      "QSPR"
+    ],
+    "answer": "QRSP"
+  },
+  {
+    "id": "defence-2023-113",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Arrange the Letters",
+    "pattern": "Direct Conceptual",
+    "question": "26. the Aravalli hill ranges of the Yamuna river and P Q are spread out over the natural landscapes the biodiversityparks R S",
+    "options": [
+      "PRSQ",
+      "QRSP",
+      "SRQP",
+      "QSPR"
+    ],
+    "answer": "PRSQ"
+  },
+  {
+    "id": "defence-2023-114",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Arrange the Letters",
+    "pattern": "Direct Conceptual",
+    "question": "27. the family found out their mother's friends were going to thatsomeof P Q R Poland in a car S",
+    "options": [
+      "PRQS",
+      "QSPR",
+      "SPRQ",
+      "RQSP"
+    ],
+    "answer": "SPRQ"
+  },
+  {
+    "id": "defence-2023-115",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Idioms and Phrases",
+    "subtopic": "Idioms",
+    "pattern": "Direct Conceptual",
+    "question": "Laughing stock",
+    "options": [
+      "someone who is completely good and honest",
+      "something that has cost a lot of money but is made fun of",
+      "a situation where you waste time",
+      "a jovial and respected person"
+    ],
+    "answer": "something that has cost a lot of money but is made fun of"
+  },
+  {
+    "id": "defence-2023-116",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "ORDERING OF SENTENCES",
+    "options": [
+      "RSPQ",
+      "QSRP",
+      "SQPR",
+      "PSRQ",
+      "QRSP"
+    ],
+    "answer": "RSPQ"
+  },
+  {
+    "id": "defence-2023-117",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "We caught him eavesdropping outside the window.",
+    "options": [
+      "volatile",
+      "wandering aimlessly",
+      "talking loudly",
+      "listening secretly"
+    ],
+    "answer": "listening secretly"
+  },
+  {
+    "id": "defence-2023-118",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The party leader exhorted his members to start preparing for the formation of their government.",
+    "options": [
+      "voluntary",
+      "elective",
+      "optional",
+      "essential"
+    ],
+    "answer": "essential"
+  },
+  {
+    "id": "defence-2023-119",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The local people are hospitable to strangers.",
+    "options": [
+      "surly",
+      "distant",
+      "frosty",
+      "cordial"
+    ],
+    "answer": "cordial"
+  },
+  {
+    "id": "defence-2023-120",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Such traditional methods seem incongruous in our technical age.",
+    "options": [
+      "mocking",
+      "constant",
+      "unvarying",
+      "inappropriate"
+    ],
+    "answer": "inappropriate"
+  },
+  {
+    "id": "defence-2023-121",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "Mohan has mercurial temperament.",
+    "options": [
+      "volatile",
+      "wandering aimlessly",
+      "talking loudly",
+      "listening secretly"
+    ],
+    "answer": "volatile"
+  },
+  {
+    "id": "defence-2023-122",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "It is obligatory for all employees to wear protective clothing.",
+    "options": [
+      "voluntary",
+      "elective",
+      "optional",
+      "essential"
+    ],
+    "answer": "essential"
+  },
+  {
+    "id": "defence-2023-123",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "She has a genetic predisposition to liver disease.",
+    "options": [
+      "resistance",
+      "immunity",
+      "vulnerability",
+      "exemption"
+    ],
+    "answer": "vulnerability"
+  },
+  {
+    "id": "defence-2023-124",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "She wore a sardonic smile on her face.",
+    "options": [
+      "mocking",
+      "constant",
+      "unvarying",
+      "inappropriate"
+    ],
+    "answer": "mocking"
+  },
+  {
+    "id": "defence-2023-125",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Antonyms",
+    "subtopic": "Antonyms",
+    "pattern": "Direct Conceptual",
+    "question": "The project wasted considerable amount of time and money.",
+    "options": [
+      "substantial",
+      "trifling",
+      "plentiful",
+      "abundant"
+    ],
+    "answer": "trifling"
+  },
+  {
+    "id": "defence-2023-126",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "It is necessary, ___ any war, to consider, not its proper justification in connecting describing linking past agreements,",
+    "options": [
+      "in regard to",
+      "connecting",
+      "describing",
+      "linking"
+    ],
+    "answer": "in regard to"
+  },
+  {
+    "id": "defence-2023-127",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "and its real justification in the balance of good which it ___ to bring to mankind.",
+    "options": [
+      "and",
+      "until",
+      "but",
+      "unless"
+    ],
+    "answer": "but"
+  },
+  {
+    "id": "defence-2023-128",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "believe that its own victory is ___.",
+    "options": [
+      "disloyalty",
+      "patriotism",
+      "infidelity",
+      "falseness"
+    ],
+    "answer": "patriotism"
+  },
+  {
+    "id": "defence-2023-129",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "The praiseworthiness of ___ this belief has become an accepted maxim of common sense: even when war is actually in progress it.",
+    "options": [
+      "nationally",
+      "individually",
+      "autonomously",
+      "both"
+    ],
+    "answer": "individually"
+  },
+  {
+    "id": "defence-2023-130",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Cloze Composition",
+    "subtopic": "Spotting Errors",
+    "pattern": "Direct Conceptual",
+    "question": "is held to be natural and right that a citizen of an enemy country ___.",
+    "options": [
+      "has been withheld",
+      "was held",
+      "had been withheld"
+    ],
+    "answer": "was held"
+  },
+  {
+    "id": "defence-2023-131",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "They were informed that the inaugural version of the scheme",
+    "options": [
+      "had three parts.",
+      "was three parts.",
+      "have three parts.",
+      "had has three parts."
+    ],
+    "answer": "had three parts."
+  },
+  {
+    "id": "defence-2023-132",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Completion of Sentence",
+    "subtopic": "Completion of Sentence",
+    "pattern": "Direct Conceptual",
+    "question": "What would you do if you won a lot of money?",
+    "options": [
+      "if you would won a lot of money?",
+      "if you have won a lot of money?",
+      "if you will win a lot of moneys?",
+      "if you won a lot of money?"
+    ],
+    "answer": "if you won a lot of money?"
+  },
+  {
+    "id": "defence-2023-133",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "concentrating attention upon the supposed advantages of the victory of our own side, we ___",
+    "options": [
+      "becoming more or less blind to the evils inseparable from war",
+      "become",
+      "had become",
+      "have been becoming"
+    ],
+    "answer": "become"
+  },
+  {
+    "id": "defence-2023-134",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "equally certain whichever side may ultimately prove ___",
+    "options": [
+      "successful",
+      "thriving",
+      "victorious",
+      "failing"
+    ],
+    "answer": "successful"
+  },
+  {
+    "id": "defence-2023-135",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "it is impossible ___",
+    "options": [
+      "to judge justly",
+      "to be judged",
+      "to judging",
+      "having judged"
+    ],
+    "answer": "to judge justly"
+  },
+  {
+    "id": "defence-2023-136",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Fill in the blanks",
+    "pattern": "Direct Conceptual",
+    "question": "whether a war is or is not likely to be beneficial to the human race. Although ___",
+    "options": [
+      "whether a war is or is not likely to be beneficial to the human race",
+      "therefore",
+      "however",
+      "since"
+    ],
+    "answer": "whether a war is or is not likely to be beneficial to the human race"
+  },
+  {
+    "id": "defence-2023-137",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "India has become with time accounting for 25 percent of the total available water the world's largest extractor of groundwater.",
+    "options": [
+      "PQRS",
+      "PRSQ",
+      "QPSR",
+      "QRPS"
+    ],
+    "answer": "QPSR"
+  },
+  {
+    "id": "defence-2023-138",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "present existential perils all over the world the extremes of climate change.",
+    "options": [
+      "RSPQ",
+      "PRSQ",
+      "QPSR",
+      "QRPS"
+    ],
+    "answer": "RSPQ"
+  },
+  {
+    "id": "defence-2023-139",
+    "exam": "DEFENCE",
+    "year": 2023,
+    "subject": "English",
+    "topic": "Grammar",
+    "subtopic": "Ordering of Chunks",
+    "pattern": "Direct Conceptual",
+    "question": "the company forecasts aviation market among the G20 countries that India will be the fastest growing.",
+    "options": [
+      "RSPQ",
+      "PSQR",
+      "SPQR",
+      "QRPS"
+    ],
+    "answer": "PSQR"
+  }
+]

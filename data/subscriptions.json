@@ -1,0 +1,16 @@
+[
+  {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/dX9x7VzBXsQ:APA91bGB18Tm94xbdimElHggOe-QDeqcRrSi8hkZYN3XdthFQOa95GwRmHRLJ5Wv6oObssLsk43OapqUgnkg1xzrboQnG4jDJF6G79wnmha4bC0Nlr_7wTQ5f_A3PDdyEtn8_OjAfJrj",
+    "keys": {
+      "p256dh": "BM9Ls1uBEpNpe6oDftIp6bWD8Q1eoeu28x7biAA1S5ykd04uMXUORypbrYtp1lNDB6rMFZasIjfZonl4uHxI6rM",
+      "auth": "OsF8dMjVJ-pnpxAjxPFJKg"
+    },
+    "notificationTime": "8:00 AM",
+    "dailyRemindersEnabled": true,
+    "selectedExams": [
+      "defence"
+    ],
+    "preferredLanguage": "English",
+    "updatedAt": "2026-12-01T19:27:05.077Z"
+  }
+]
